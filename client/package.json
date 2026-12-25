@@ -1,0 +1,28 @@
+{
+  "name": "saloon-client",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predev": "node scripts/download-images.js",
+    "prebuild": "node scripts/download-images.js",
+    "images": "node scripts/download-images.js"
+  },
+  "dependencies": {
+    "axios": "^1.22.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "react-toastify": "^11.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.4"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

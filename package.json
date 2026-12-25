@@ -1,0 +1,17 @@
+{
+  "name": "saloon-major-project",
+  "version": "1.0.0",
+  "description": "Saloon booking website (MERN stack)",
+  "scripts": {
+    "postinstall": "npm install --prefix server && npm install --prefix client",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently -n server,client -c yellow,cyan \"npm run server\" \"npm run client\"",
+    "test:api": "npm run test:api --prefix server",
+    "build": "npm run build --prefix client",
+    "start": "npm start --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
